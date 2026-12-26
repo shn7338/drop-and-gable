@@ -30,7 +30,20 @@ The wall area is 6,500 square inches. One roll contains 7,200 square inches, yet
 | --- | --- | --- |
 | [Ceiling rising left to right](https://dropandgable.pages.dev/#slope) | 140 wide, heights 60 and 108, balanced edges, 21 × 396 roll, 4 total trim, 20.5 half-drop repeat, one repeat reserved per roll | 7 strips totaling 640 in, 2 physical rolls |
 | [Flat wall with a half-drop print](https://dropandgable.pages.dev/#flat) | 120 × 96 wall, same roll, repeat, reserve and trim | 6 strips, 2 rolls. Odd strips come from roll 1, even strips from roll 2 |
-| [Check a single versus double roll quote](https://dropandgable.pages.dev/single-double-roll) | Set the flat example to free match. Compare 396 vs 198 in of continuous paper | 2 long rolls vs 6 short rolls |
+| [Single vs double roll calculator](https://dropandgable.pages.dev/single-double-roll) | 120 × 96 wall, 4 total trim, 21 in wide, free match, 396 vs 198 in of continuous paper | 2 long rolls vs 6 short rolls |
+
+## When is the lower listed price more expensive?
+
+Open the [two-offer comparison](https://dropandgable.pages.dev/single-double-roll). The six strips in the example each need an unbroken 100 inches. Both prices below are hypothetical and use the same currency.
+
+| What the seller means | What arrives | Cost before delivery |
+| --- | --- | ---: |
+| 38 per nominal single, charged twice on each continuous double | 2 rolls at 396 in each | 4 × 38 = 152 |
+| 29 per separate short roll | 6 rolls at 198 in each | 6 × 29 = 174 |
+
+The second quote wins at 25.33 per short roll. At 25.34, six cost 152.04. Try a delivery fee of 22 on the first quote to tie the original totals. Then remove that fee and check the spare-roll box. One unopened roll changes the totals to 228 and 203.
+
+For sloped ceilings, peaks or multiple walls, open the [planner](https://dropandgable.pages.dev/#slope), then choose **Compare two roll prices** under the cut list. The link carries dimensions and any entered roll price. Check the match and packaging on both offers. The quote comparison runs in the browser. The offline skill below returns the cutting plan for one product at a time.
 
 ## How high can I paper and still get four drops?
 
