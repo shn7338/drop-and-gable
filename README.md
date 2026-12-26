@@ -1,0 +1,51 @@
+# Drop & Gable · Wallpaper roll calculator
+
+[Open the planner](https://dropandgable.pages.dev/) · [Try a sloped wall](https://dropandgable.pages.dev/#slope) · [Check a gable](https://dropandgable.pages.dev/#check) · [Read the method](https://dropandgable.pages.dev/method)
+
+A roll can contain more square footage than the wall and still run short. Drop & Gable lays out vertical strips, checks the high point inside each strip and fits the blanks onto physical rolls. Use it when ordering patterned wallpaper for an attic, comparing roll lengths or preparing a printed cutting list for a paperhanger.
+
+![The center strip must reach the 90-inch peak although both seams are 80 inches tall.](five-strips.svg)
+
+## Verify the estimate by hand
+
+Open the [five-strip example](https://dropandgable.pages.dev/#check). All lengths below are inches.
+
+* The wall is 100 wide with two 40-high edges. Its peak is 90 high, 50 from the left.
+* Each roll is 20 wide and 360 long. The match is free. Allow 4 extra per strip, split equally between top and bottom.
+* Five full widths cover the wall. The middle blank must include the ridge.
+
+| Strip | Span from left | Highest point | Blank | Roll | Start on roll |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A1 | 0–20 | 60 | 64 | 1 | 0 |
+| A2 | 20–40 | 80 | 84 | 1 | 64 |
+| A3 | 40–60 | 90 | 94 | 1 | 148 |
+| A4 | 60–80 | 80 | 84 | 1 | 242 |
+| A5 | 80–100 | 60 | 64 | 2 | 0 |
+
+The wall area is 6,500 square inches. One roll contains 7,200 square inches, yet the five blanks add up to **390 linear inches**. Two rolls are needed. The first has 34 inches left, the second 296. See the [diagram and off-center variation](https://dropandgable.pages.dev/gable-wall-wallpaper).
+
+## Compare other jobs
+
+| Use case | Enter or open | Expected outcome |
+| --- | --- | --- |
+| [Ceiling rising left to right](https://dropandgable.pages.dev/#slope) | 140 wide, heights 60 and 108, balanced edges, 21 × 396 roll, 4 total trim, 20.5 half-drop repeat, one repeat reserved per roll | 7 strips totaling 640 in, 2 physical rolls |
+| [Flat wall with a half-drop print](https://dropandgable.pages.dev/#flat) | 120 × 96 wall, same roll, repeat, reserve and trim | 6 strips, 2 rolls. Odd strips come from roll 1, even strips from roll 2 |
+| [Check a single versus double roll quote](https://dropandgable.pages.dev/single-double-roll) | Set the flat example to free match. Compare 396 vs 198 in of continuous paper | 2 long rolls vs 6 short rolls |
+
+## Inputs, output and boundaries
+
+Choose inches or centimeters. Enter usable width and continuous roll length, the **full** vertical repeat for straight or half-drop matching, total trim and optional price per physical roll. Use a common level baseline for heights. Up to eight wall faces can share one stock of paper.
+
+The browser draws seams and produces a physical roll count, strip lengths, matching gaps, starting marks and remaining tails. The results can be printed or saved as CSV. For matching paper, starts are measured from the same chosen motif on each roll. The starting reserve is separate. Never add a listed gap to the start again.
+
+Openings are counted in full. Corners start separately. Curved profiles, rising floors, numbered murals, continuous corner wraps and third-drop matches require a separate plan. The packing method compares several cutting orders and does not guarantee a global minimum. Check the actual label and batch before ordering.
+
+## For readers and software tools
+
+[Examples in JSON](examples.json) contain tested inputs and expected output in wall order. [The text directory](https://dropandgable.pages.dev/llms.txt) links to the public guides. The interactive calculator runs in a browser. The guides and examples are readable without JavaScript. There is no hosted calculation API.
+
+Run `python check.py` with Python 3.10+ to verify the geometry, matching and roll capacities in the three fixtures using only the standard library. This repository contains examples and a checker for the live site.
+
+## Privacy and feedback
+
+Calculations run locally. Shared links include dimensions and any price in the URL fragment. Anyone receiving the link can read those values. [Read the privacy notice](https://dropandgable.pages.dev/privacy). To [report a calculation issue](https://github.com/shn7338/drop-and-gable/issues), use non-identifying measurements and the expected result. GitHub issues are public. Leave out names, order details, addresses and private photos.

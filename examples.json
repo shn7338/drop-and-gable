@@ -1,0 +1,225 @@
+[
+  {
+    "url": "https://dropandgable.pages.dev/#check",
+    "unit": "in",
+    "wall": {
+      "width": 100,
+      "ceiling_points": [
+        [
+          0,
+          40
+        ],
+        [
+          50,
+          90
+        ],
+        [
+          100,
+          40
+        ]
+      ],
+      "alignment": "balanced"
+    },
+    "roll": {
+      "width": 20,
+      "length": 360,
+      "trim": 4,
+      "match": "free",
+      "repeat": 0,
+      "reserve": 0
+    },
+    "expected": {
+      "blanks": [
+        64,
+        84,
+        94,
+        84,
+        64
+      ],
+      "roll_count": 2,
+      "rolls": [
+        {
+          "cuts": [
+            [
+              "A1",
+              0
+            ],
+            [
+              "A2",
+              64
+            ],
+            [
+              "A3",
+              148
+            ],
+            [
+              "A4",
+              242
+            ]
+          ],
+          "tail": 34
+        },
+        {
+          "cuts": [
+            [
+              "A5",
+              0
+            ]
+          ],
+          "tail": 296
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://dropandgable.pages.dev/#flat",
+    "unit": "in",
+    "wall": {
+      "width": 120,
+      "ceiling_points": [
+        [
+          0,
+          96
+        ],
+        [
+          120,
+          96
+        ]
+      ],
+      "alignment": "balanced"
+    },
+    "roll": {
+      "width": 21,
+      "length": 396,
+      "trim": 4,
+      "match": "half",
+      "repeat": 20.5,
+      "reserve": 20.5
+    },
+    "expected": {
+      "blanks": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "roll_count": 2,
+      "rolls": [
+        {
+          "cuts": [
+            [
+              "A1",
+              0
+            ],
+            [
+              "A3",
+              102.5
+            ],
+            [
+              "A5",
+              205
+            ]
+          ],
+          "tail": 70.5
+        },
+        {
+          "cuts": [
+            [
+              "A2",
+              10.25
+            ],
+            [
+              "A4",
+              112.75
+            ],
+            [
+              "A6",
+              215.25
+            ]
+          ],
+          "tail": 60.25
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://dropandgable.pages.dev/#slope",
+    "unit": "in",
+    "wall": {
+      "width": 140,
+      "ceiling_points": [
+        [
+          0,
+          60
+        ],
+        [
+          140,
+          108
+        ]
+      ],
+      "alignment": "balanced"
+    },
+    "roll": {
+      "width": 21,
+      "length": 396,
+      "trim": 4,
+      "match": "half",
+      "repeat": 20.5,
+      "reserve": 20.5
+    },
+    "expected": {
+      "blanks": [
+        70,
+        77.2,
+        84.4,
+        91.6,
+        98.8,
+        106,
+        112
+      ],
+      "roll_count": 2,
+      "rolls": [
+        {
+          "cuts": [
+            [
+              "A1",
+              1
+            ],
+            [
+              "A2",
+              86.05
+            ],
+            [
+              "A3",
+              171.1
+            ],
+            [
+              "A4",
+              256.15
+            ]
+          ],
+          "tail": 27.75
+        },
+        {
+          "cuts": [
+            [
+              "A5",
+              13.2
+            ],
+            [
+              "A6",
+              118.75
+            ],
+            [
+              "A7",
+              225.5
+            ]
+          ],
+          "tail": 38
+        }
+      ]
+    }
+  }
+]
