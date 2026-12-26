@@ -32,6 +32,18 @@ The wall area is 6,500 square inches. One roll contains 7,200 square inches, yet
 | [Flat wall with a half-drop print](https://dropandgable.pages.dev/#flat) | 120 × 96 wall, same roll, repeat, reserve and trim | 6 strips, 2 rolls. Odd strips come from roll 1, even strips from roll 2 |
 | [Check a single versus double roll quote](https://dropandgable.pages.dev/single-double-roll) | Set the flat example to free match. Compare 396 vs 198 in of continuous paper | 2 long rolls vs 6 short rolls |
 
+## How high can I paper and still get four drops?
+
+Try the [drops per roll calculator](https://dropandgable.pages.dev/drops-per-roll). Its default 10.05 m roll has a straight 64 cm repeat. Set aside one repeat at the start and add 10 cm total trim to each strip. The last strip needs no matching space after it.
+
+| Papered height | Blank | Distance between starts | Length needed for four | Drops that fit |
+| --- | --- | --- | --- | --- |
+| 182 cm | 192 cm | 192 cm | 64 + 3 × 192 + 192 = 832 cm | 4 |
+| 183 cm | 193 cm | 256 cm | 64 + 3 × 256 + 193 = 1,025 cm | 3 |
+| 240 cm | 250 cm | 256 cm | 64 + 3 × 256 + 250 = 1,082 cm | 3 |
+
+One extra centimeter pushes the next start past three repeats. A 250 cm wall would need a chair rail at least 68 cm above the floor to stay within the four-drop limit. Leave margin for uneven ceilings and the actual print.
+
 ## Inputs, output and boundaries
 
 Choose inches or centimeters. Enter usable width and continuous roll length, the **full** vertical repeat for straight or half-drop matching, total trim and optional price per physical roll. Use a common level baseline for heights. Up to eight wall faces can share one stock of paper.
@@ -55,6 +67,12 @@ The [wallpaper-cut-list skill](skills/wallpaper-cut-list/SKILL.md) includes a st
 ```
 
 Run `node skills/wallpaper-cut-list/scripts/calculate.mjs wall.json` from the repository root. Expect two rolls, seven strips, 640 inches of blanks and 65.75 inches of remaining tails after gaps and starting reserves. Add `--link` to generate an optional [interactive plan](https://dropandgable.pages.dev/#slope) URL with your measurements. The command never opens that URL.
+
+For a single roll, save this second example as `roll.json` and run `node skills/wallpaper-cut-list/scripts/capacity.mjs roll.json`. The result for 240 cm is **3 drops**, a **77 cm** shortfall for four and a **182 cm** maximum papered height for four. Try changing only `height` to 182 and 183 to reproduce the table. This model cuts equal blanks in hanging order. The full planner can split half-drop sequences over two rolls.
+
+```json
+{"unit":"cm","roll":1005,"height":240,"trim":10,"match":"straight","repeat":64,"buffer":true,"target":4}
+```
 
 ## Privacy and feedback
 
