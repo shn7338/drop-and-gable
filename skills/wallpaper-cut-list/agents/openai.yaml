@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wallpaper Cut List"
+  short_description: "Plan wallpaper strips for flat, sloped and gable walls"
+  default_prompt: "Use $wallpaper-cut-list to calculate the rolls and cutting order from my wall measurements."

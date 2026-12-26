@@ -46,6 +46,16 @@ Openings are counted in full. Corners start separately. Curved profiles, rising 
 
 Run `python check.py` with Python 3.10+ to verify the geometry, matching and roll capacities in the three fixtures using only the standard library. This repository contains examples and a checker for the live site.
 
+### Run your own plan offline
+
+The [wallpaper-cut-list skill](skills/wallpaper-cut-list/SKILL.md) includes a standalone Node.js 18+ command. No installation, tracking calls or browser session are needed. Save the example below as a local JSON file.
+
+```json
+{"unit":"in","walls":[{"type":"slope","width":140,"left":60,"right":108}],"rw":21,"rl":396,"match":"half","repeat":20.5,"trim":4}
+```
+
+Run `node skills/wallpaper-cut-list/scripts/calculate.mjs wall.json` from the repository root. Expect two rolls, seven strips, 640 inches of blanks and 65.75 inches of remaining tails after gaps and starting reserves. Add `--link` to generate an optional [interactive plan](https://dropandgable.pages.dev/#slope) URL with your measurements. The command never opens that URL.
+
 ## Privacy and feedback
 
 Calculations run locally. Shared links include dimensions and any price in the URL fragment. Anyone receiving the link can read those values. [Read the privacy notice](https://dropandgable.pages.dev/privacy). To [report a calculation issue](https://github.com/shn7338/drop-and-gable/issues), use non-identifying measurements and the expected result. GitHub issues are public. Leave out names, order details, addresses and private photos.
