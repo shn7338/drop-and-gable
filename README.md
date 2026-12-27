@@ -6,6 +6,12 @@ A roll can contain more square footage than the wall and still run short. Drop &
 
 ![The center strip must reach the 90-inch peak although both seams are 80 inches tall.](five-strips.svg)
 
+## Measure on site
+
+Download the [one-page fillable worksheet](https://dropandgable.pages.dev/wallpaper-measurement-sheet.pdf) or open the [measurement guide](https://dropandgable.pages.dev/how-to-measure). It covers eight wall profiles, one roll label and two shop offers. Print on US Letter or use Fit on A4. Use a PDF reader with form support to type and save locally. The QR code opens the planner without embedding any entries.
+
+On a gable, record width W, left and right heights L and R, peak height P, and horizontal peak position X from the left. For W = 140 and X = 84, check for a 56-inch run on the right. For L = 60, R = 70 and P = 108, the halfway heights on straight slopes should be 84 and 89 inches. To use the offline skill, copy W, L, R, P and X to `width`, `left`, `right`, `peak` and `x` respectively. Keep completed sheets and shop quotes private.
+
 ## Verify the estimate by hand
 
 Open the [five-strip example](https://dropandgable.pages.dev/#check). All lengths below are inches.
