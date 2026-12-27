@@ -49,7 +49,9 @@ Open the [two-offer comparison](https://dropandgable.pages.dev/single-double-rol
 
 The second quote wins at 25.33 per short roll. At 25.34, six cost 152.04. Try a delivery fee of 22 on the first quote to tie the original totals. Then remove that fee and check the spare-roll box. One unopened roll changes the totals to 228 and 203.
 
-For sloped ceilings, peaks or multiple walls, open the [planner](https://dropandgable.pages.dev/#slope), then choose **Compare two roll prices** under the cut list. The link carries dimensions and any entered roll price. Check the match and packaging on both offers. The quote comparison runs in the browser. The offline skill below returns the cutting plan for one product at a time.
+For sloped ceilings, peaks or multiple walls, open the [planner](https://dropandgable.pages.dev/#slope), then choose **Compare two roll prices** under the cut list. The link carries dimensions and any entered roll price. Check the match and packaging on both offers. You can print the comparison or create a separate link with both prices and fees.
+
+For an offline comparison, run `node skills/wallpaper-cut-list/scripts/compare.mjs quotes.json` from this repository with Node.js 18+. [View the example input](quotes.json). The output includes pack counts, physical rolls, totals, the winning offer and the price the higher offer must reach to beat it. Use `--link` only if you want a shareable URL containing both quotes and the wall dimensions. Nothing is uploaded by the command.
 
 ## How high can I paper and still get four drops?
 

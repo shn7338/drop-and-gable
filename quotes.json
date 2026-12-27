@@ -1,0 +1,9 @@
+{
+  "unit": "in",
+  "trim": 4,
+  "walls": [{"type":"flat","width":120,"left":96}],
+  "offers": [
+    {"rw":21,"rl":396,"match":"free","basis":"half","price":"38.00"},
+    {"rw":21,"rl":198,"match":"free","basis":"roll","price":"29.00"}
+  ]
+}

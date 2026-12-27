@@ -1,6 +1,6 @@
 ---
 name: wallpaper-cut-list
-description: Estimate wallpaper rolls and cut positions for flat, sloped or gable walls. Check how many equal drops fit on one roll and the maximum height for a target count. Supports free, straight and half-drop matching.
+description: Plan wallpaper rolls for flat, sloped or gable walls. Calculate cuts, pattern matching, drops per roll and maximum height. Compare two offers priced by single, double or pack, including delivery and spare rolls.
 ---
 
 # Wallpaper cut list
@@ -39,3 +39,23 @@ For equal drops cut in hanging order starting at pattern A, use `node scripts/ca
 `roll` is continuous length. `height` excludes trim. `target` is an integer from 1 to 100. The match and reserve conventions are the same as above. For this example the usable paper begins after 64 cm. Starts are 256 cm apart, and each blank uses 250 cm. Only three fit. Four require 1,082 cm, a shortfall of 77 cm. Reducing the height to 182 cm allows four drops. At 183 cm the matching gaps return.
 
 Read `max_height_for_target` as the mathematical limit rounded down to 0.001 unit. A null value means even 0.001 does not fit. `tail` is what remains after cutting the maximum number at the supplied height. Use the [interactive height check](https://dropandgable.pages.dev/drops-per-roll) to compare lengths. Use the multi-wall planner for nonuniform heights and alternative cutting orders.
+
+## Compare quotes
+
+Use `node scripts/compare.mjs` with a JSON object on stdin or a path to a JSON file. Offers A and B share the same walls, units and trim. Each offer has its own roll width, continuous length, match and full repeat. The reserve defaults to one repeat for matched paper. Use one currency and decimal strings with up to two decimal places for prices and fees.
+
+```json
+{
+  "unit":"in","trim":4,"walls":[{"type":"flat","width":120,"left":96}],
+  "offers":[
+    {"rw":21,"rl":396,"match":"free","basis":"half","price":"38"},
+    {"rw":21,"rl":198,"match":"free","basis":"roll","price":"29"}
+  ]
+}
+```
+
+Choose `half` if the seller charges two nominal singles per continuous bolt, `roll` per physical roll or `pack` for the full package. Optional `pack` is the number of physical rolls per pack, default 1. Optional `fee` is the fixed delivery charge per order, default "0". At the top level, `spare: true` requests at least one extra roll before rounding up to packs.
+
+The example costs 152.00 and 174.00. The higher offer must fall to 25.33 per listed unit or less to win. With a spare, the second offer wins 203.00 to 228.00. A null `lower_total` means a tie. A null `price_to_beat_other` means a tie or no qualifying positive two-decimal price. These figures exclude tax, labor and returns.
+
+Only add `--link` when a shareable comparison is requested. Anyone with that URL can read the dimensions, prices and fees. No command opens a link. The [browser comparison](https://dropandgable.pages.dev/single-double-roll) also accepts manual entries.
